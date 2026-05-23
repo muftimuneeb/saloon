@@ -1,0 +1,110 @@
+/* 
+    Professional Citrus Gradient Theme 
+    Colors: Emerald Green (#10b981) to Amber Orange (#f59e0b)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --grad-start: #10b981; /* Emerald Green */
+    --grad-end: #f59e0b;   /* Amber Orange */
+    --bg-body: #f4f7f6;
+    --text-dark: #1e293b;
+}
+
+body {
+    font-family: 'Inter', sans-serif !important;
+    background-color: var(--bg-body) !important;
+    color: var(--text-dark);
+}
+
+/* --- FULL GRADIENT SIDEBAR --- */
+.dark-sidenav .left-sidenav {
+    background: linear-gradient(180deg, var(--grad-start) 0%, var(--grad-end) 100%) !important;
+    border-right: none;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.1);
+}
+
+/* Sidebar Logo Area */
+.brand {
+    background-color: rgba(0,0,0,0.05) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Sidebar Menu Links */
+.left-sidenav-menu li > a {
+    color: rgba(255, 255, 255, 0.85) !important; /* Semi-transparent white */
+    font-weight: 500;
+    margin: 5px 12px;
+    padding: 12px 15px !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.left-sidenav-menu li > a i {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Sidebar Hover */
+.left-sidenav-menu li > a:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #fff !important;
+}
+
+/* ACTIVE Sidebar Link */
+.left-sidenav-menu li.mm-active > a, 
+.left-sidenav-menu li > a.active {
+    background-color: #ffffff !important; /* White background for active item */
+    color: var(--grad-start) !important;   /* Green text for active item */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-weight: 700;
+}
+
+.left-sidenav-menu li.mm-active > a i,
+.left-sidenav-menu li > a.active i {
+    color: var(--grad-start) !important;
+}
+
+/* --- TOPBAR --- */
+.topbar .navbar-custom {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-user-name {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* --- CARDS & CONTENT --- */
+.card {
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+.page-title {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* Gradient Button */
+.btn-primary {
+    background: linear-gradient(90deg, var(--grad-start) 0%, var(--grad-end) 100%) !important;
+    border: none !important;
+    padding: 8px 20px;
+    font-weight: 600;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Footer */
+footer.footer {
+    background: transparent;
+    color: #94a3b8;
+}
