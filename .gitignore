@@ -15,3 +15,6 @@ Thumbs.db
 
 # WAMP specific
 *.sql
+
+public/assets/pages/jquery.leaflet-map.init.js
+public/assets/pages/jquery.profile.init.js
